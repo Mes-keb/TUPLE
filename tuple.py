@@ -38,3 +38,6 @@ fruits = ("apple", "bannana", "orange")
 print("apple" in fruits)
 print("mango" in fruits)
 
+# 15. checking if an item does not exist with not in
+fruits = ("apple", "bannana", "orange")
+print("mango" not in fruits)
