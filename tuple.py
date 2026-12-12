@@ -25,3 +25,9 @@ print(numbers[::3])
 # we can use slicing to reverse a tuple.
 animals = ("cat", "dog", "rabbit", "lion")
 print(animals[::-1])
+
+# part 3: tuple functions and methods
+# 13. finding the number of items with len()
+# the len() function counts the items.
+animals = ("cat", "dog", "lion", "elephant")
+print(len(animals))
