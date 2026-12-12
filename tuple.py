@@ -46,3 +46,17 @@ print("mango" not in fruits)
 # the count() method tells us how many times an item appears.
 numbers = (10, 20, 10, 30, 10, 40)
 print(numbers.count(10))
+
+# 17. finding an items position with index()
+# the index() method finds the position of an item.
+animals = ("cat", "dog", "lion", "rabbit")
+print(animals.index("lion"))
+# important: if an item appears more than once, index() returns its first position.
+numbers = (5, 10, 5, 20)
+print(numbers.index(5))
+
+# 18. finding the smallest and largest numbers
+# use min() and max().
+numbers = (15, 5, 30, 10, 20)
+print(min(numbers))
+print(max(numbers))
