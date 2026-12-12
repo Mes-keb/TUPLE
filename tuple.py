@@ -6,3 +6,17 @@
 # example:
 numbers = (10, 20, 30, 40, 50)
 print(numbers[1:4])
+
+# other examples:
+numbers = (10, 20, 30, 40, 50)
+print(numbers[:3])
+print(numbers[2:])
+print(numbers[:])
+
+# 11. Slicing with steps
+# A step tells python how many positions to skip
+numbers = (1, 2, 3, 4, 5, 6, 7, 8)
+print(numbers[::2])
+
+# another example:
+print(numbers[::3])
