@@ -20,3 +20,8 @@ print(numbers[::2])
 
 # another example:
 print(numbers[::3])
+
+# 12. reverse a tuple
+# we can use slicing to reverse a tuple.
+animals = ("cat", "dog", "rabbit", "lion")
+print(animals[::-1])
