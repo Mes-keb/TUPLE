@@ -31,3 +31,10 @@ print(animals[::-1])
 # the len() function counts the items.
 animals = ("cat", "dog", "lion", "elephant")
 print(len(animals))
+
+# 14. checking if an item exists with in
+# The in keyboard checks wether an item exists.
+fruits = ("apple", "bannana", "orange")
+print("apple" in fruits)
+print("mango" in fruits)
+
